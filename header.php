@@ -189,33 +189,38 @@ if ($useragent)
                     	<div class="submenu_title"><a href="<?=$ir_link?>announcement.php">Company Announcements</a></div>
                     	<!-- <div class="submenu_title"><a href="<?=$ir_link?>docs/agm2017.pdf" target="_blank">Annual General Meeting</a></div> -->
                     	<div class="submenu_title"><a href="javascript:;">Annual General Meeting</a>
-                    		<div class="subsubmenu subsubsubmenu" style="margin-top: 58px;"><a href="javascript:;" >2024</a>
+                    	<div class="subsubmenu subsubsubmenu" style="margin-top: 58px;"><a href="javascript:;" >2025</a>
+                    			<div class="subsubsubmenu2" style=""><a href="<?=$ir_link?>docs/agm2025.pdf" target="_blank">AGM 2025 Minutes</a></div>
+                    			<div class="subsubsubmenu2"  style="margin-top: 38px;"><a href="<?=$ir_link?>docs/mswg2025.pdf" target="_blank">Letter to MSWG</a></div> 
+								<!-- <div class="subsubsubmenu2"><a href="<?=$ir_link?>docs/mswg2025.pdf" target="_blank">Letter to MSWG</a></div> -->
+                    		</div>	
+						<div class="subsubmenu subsubsubmenu" style="margin-top: 94px;"><a href="javascript:;" >2024</a>
                     			<div class="subsubsubmenu2" style=""><a href="<?=$ir_link?>docs/agm2024.pdf" target="_blank">AGM 2024 Minutes</a></div>
                     			<div class="subsubsubmenu2"  style="margin-top: 38px;"><a href="<?=$ir_link?>docs/mswg2024.pdf" target="_blank">Letter to MSWG</a></div>
                     		</div>
-                    		<div class="subsubmenu subsubsubmenu" style="margin-top: 94px;"><a href="javascript:;" >2023</a>
+                    		<div class="subsubmenu subsubsubmenu" style="margin-top: 130px;"><a href="javascript:;" >2023</a>
                     			<div class="subsubsubmenu2" style=""><a href="<?=$ir_link?>docs/agm2023.pdf" target="_blank">AGM 2023 Minutes</a></div>
                     			<div class="subsubsubmenu2"  style="margin-top: 38px;"><a href="<?=$ir_link?>docs/mswg2023.pdf" target="_blank">Letter to MSWG</a></div>
                     		</div>
-                    		<div class="subsubmenu subsubsubmenu" style="margin-top: 130px;"><a href="javascript:;" >2022</a>
+                    		<div class="subsubmenu subsubsubmenu" style="margin-top: 166px;"><a href="javascript:;" >2022</a>
                     			<div class="subsubsubmenu2" style=""><a href="<?=$ir_link?>docs/agm2022.pdf" target="_blank">AGM 2022 Minutes</a></div>
                     			<div class="subsubsubmenu2"  style="margin-top: 38px;"><a href="<?=$ir_link?>docs/mswg2022.pdf" target="_blank">Letter to MSWG</a></div>
                     		</div>
-                    		<div class="subsubmenu subsubsubmenu" style="margin-top: 166px;"><a href="javascript:;" >2021</a>
+                    		<div class="subsubmenu subsubsubmenu" style="margin-top: 202px;"><a href="javascript:;" >2021</a>
                     			<div class="subsubsubmenu2" style=""><a href="<?=$ir_link?>docs/agm2021.pdf" target="_blank">AGM 2021 Minutes</a></div>
                     			<div class="subsubsubmenu2" style="margin-top: 38px;"><a href="<?=$ir_link?>docs/mswg2021.pdf" target="_blank">Letter to MSWG</a></div>
                     		</div>
-                    		<div class="subsubmenu subsubsubmenu1" style="margin-top: 202px;"><a href="javascript:;" >2020</a>
+                    		<div class="subsubmenu subsubsubmenu1" style="margin-top: 238px;"><a href="javascript:;" >2020</a>
                     			<div class="subsubsubmenu3" style=""><a href="<?=$ir_link?>docs/agm2020.pdf" target="_blank">AGM 2020 Minutes</a></div>
                     			<div class="subsubsubmenu3" style="margin-top: 38px;"><a href="<?=$ir_link?>docs/mswg2020.pdf" target="_blank">Letter to MSWG</a></div>
                     		</div>
-                    		<div class="subsubmenu subsubsubmenu2" style="margin-top: 238px;"><a href="javascript:;" >2019</a>
+                    		<div class="subsubmenu subsubsubmenu2" style="margin-top: 274px;"><a href="javascript:;" >2019</a>
                     			<div class="subsubsubmenu4" style=""><a href="<?=$ir_link?>docs/agm2019.pdf" target="_blank">AGM 2019 Minutes</a></div>
                     		</div>
-                    		<div class="subsubmenu subsubsubmenu3" style="margin-top: 274px;"><a href="javascript:;" >2018</a>
+                    		<div class="subsubmenu subsubsubmenu3" style="margin-top: 310px;"><a href="javascript:;" >2018</a>
                     			<div class="subsubsubmenu5" style=""><a href="<?=$ir_link?>docs/agm2018.pdf" target="_blank">AGM 2018 Minutes</a></div>
                     		</div>
-                    		<div class="subsubmenu subsubsubmenu4" style="margin-top: 310px;"><a href="javascript:;" >2017</a>
+                    		<div class="subsubmenu subsubsubmenu4" style="margin-top: 346px;"><a href="javascript:;" >2017</a>
                     			<div class="subsubsubmenu6" style=""><a href="<?=$ir_link?>docs/agm2017.pdf" target="_blank">AGM 2017 Minutes</a></div>
                     		</div>
                     		<!-- <div class="subsubmenu" style="margin-top: 94px;"><a href="<?=$ir_link?>docs/agm2019.pdf" target="_blank">AGM 2019 Minutes</a></div>
